@@ -1,0 +1,1 @@
+export default function Page(){return <main style={{padding:32,background:'#0f1117',color:'#fff',minHeight:'100vh'}}><h1>Arc Smart Connect Agent</h1><p>USDC-bounded AI service intents on Arc.</p></main>}
